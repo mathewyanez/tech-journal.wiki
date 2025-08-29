@@ -8,3 +8,7 @@
 > Cross-over cables: Used to connect routers to routers. (Same device to same device that would otherwise be using different pins)
 
 ==Switches Transmit on 3 and 6, and receive on 1 and 2. Everything else does the opposite.==
+
+Sources:
+
+[Jeremey IT Lab 2](https://www.youtube.com/watch?v=ieTH5lVhNaY&list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ&index=4)
