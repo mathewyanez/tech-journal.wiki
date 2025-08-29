@@ -1,1 +1,2 @@
-**[[Auto MDIX]]
+**[[Auto MDI-X]]
+**[[OSI Model]]
