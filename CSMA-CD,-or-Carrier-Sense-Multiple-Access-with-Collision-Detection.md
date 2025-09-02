@@ -1,0 +1,1 @@
+primarily used in early Ethernet networks, devices would wait until they see an empty channel to start sending messages.
