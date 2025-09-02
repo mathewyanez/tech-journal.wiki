@@ -4,4 +4,5 @@ Token Passing/Token Ring Topology: Obsolete, would only really be used in places
 Shape of a packet:
 
 DST ADDR: 6 BYTES | SRC 6 BYTES | Type 2 BYTES | 1500 BYTES Data | Trailer 4 BYTES (FCS)
-![packet](https://github.com/user-attachments/assets/7a384df2-e70d-48d7-ac09-594a991c18e7)
+
+<img width="1200" height="241" alt="betterpacket" src="https://github.com/user-attachments/assets/df5b8c62-d117-44f6-9b93-465bc438dcd5" />
