@@ -1,5 +1,5 @@
-*[[Auto MDI‐X]]
+#### *[[Auto MDI‐X]]
 
-**[[OSI Model]]
+#### **[[OSI Model]]
 
-**[[Token Passing/Token Ring Topology]]
+#### **[[Token Passing/Token Ring Topology]]
