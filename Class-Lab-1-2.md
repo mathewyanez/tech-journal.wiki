@@ -4,5 +4,3 @@ Token Passing/Token Ring Topology: Obsolete, would only really be used in places
 Shape of a packet:
 
 DST ADDR: 6 BYTES | SRC 6 BYTES | Type 2 BYTES | 1500 BYTES Data | Trailer 4 BYTES (FCS)
-
-![alt](https://www.researchgate.net/profile/Isara-Anantavrasilp/publication/49288737/figure/fig4/AS:669528941924353@1536639547060/Packet-encapsulation-TCP-IP-architecture-encapsulates-the-data-from-the-upper-layer-by.png)
