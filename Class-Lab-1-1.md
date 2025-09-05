@@ -2,6 +2,11 @@
 
 Virtual machines, basic labs, OSI Model, Syllabus.
 
+[[tracert]]
+[[nslookup]]
+[[DNS]]
+
+
 
 
 
