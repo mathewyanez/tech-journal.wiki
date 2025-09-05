@@ -1,0 +1,1 @@
+Will report each router encountered between your workstation and google.com.
