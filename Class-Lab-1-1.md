@@ -2,6 +2,8 @@
 
 Virtual machines, basic labs, OSI Model, Syllabus.
 
+Found IP adresses, Subnet Mask, Default Gateway
+
 [[tracert]]
 [[nslookup]]
 [[DNS]]
