@@ -1,0 +1,1 @@
+ translates human-readable domain names (like "google.com") into numerical IP addresses (like 172.217.160.142)
