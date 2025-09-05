@@ -1,0 +1,1 @@
+Used to qeury the DNS to obtain domain name or IP AAdress mapping or any other DNS record.
