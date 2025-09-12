@@ -4,6 +4,8 @@
 
 ==arp -a== : Displays all connections my computer had made previously and has stored in ARP table. 
 
+==arp -d== : Deletes the ARP cache on local computer. 
+
 ==Ping== : sends a request to confirm a connection to another computer with ICMP packet, should receive one back if works. 
 
 **In this lab a VM while recommended was not required, and viewing the computers on the network when pinging one at times firewalls would prevent the pings from going through. ARP broadcast different from ICMP.**
