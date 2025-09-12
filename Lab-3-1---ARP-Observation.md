@@ -32,4 +32,4 @@ Deliverable 5 Drawing:
 
 
 
-**Deliverable 6**: I would send a request to my Default gateway, and from there the router would do the rest, I would never see the MAC address on googles end. 
+**Deliverable 6**: I would send a request to my Default gateway, and from there the router would do the rest, I would never see the MAC address on googles end. To see the MAC address on googles end you would have to do some very illegal things. 
