@@ -23,7 +23,9 @@ The Reply:
 
 For **Deliverable 3** the whether it is the ARP request or reply, it is simply responding to and confirming that it received the message from the other IP address/Computer. It is responding, my IP address is at this MAC address. It asks all the computes who this IP belongs to, it than responds back that that address is at said MAC address. 
 
-**Deliverable 4**: ![[Pasted image 20250912155551.png]]
+**Deliverable 4**: 
+<img width="1030" height="316" alt="Screenshot 2025-09-12 155533" src="https://github.com/user-attachments/assets/ac1248ed-4b16-4ed2-98d0-afb218db47c6" />
+
 
 Deliverable 5 Drawing: 
 ![drawing](https://github.com/user-attachments/assets/ea07fbe3-b352-485e-ae48-c0efda93da87)
