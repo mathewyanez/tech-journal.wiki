@@ -13,12 +13,11 @@ Default Gateway: 192.168.1.250
 **Deliverables 1, and 2:**
 
 ARP broadcast source and destination MAC address.
+
 <img width="619" height="459" alt="Git1" src="https://github.com/user-attachments/assets/eb63ead0-6b7e-44b8-a926-0cb1d86c551f" />
 
-
-
-
 The Reply: 
+
 <img width="686" height="464" alt="Git2" src="https://github.com/user-attachments/assets/014740c8-7faa-460c-899f-fcbe1680a868" />
 
 
