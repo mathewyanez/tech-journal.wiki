@@ -3,6 +3,10 @@
 ARP is just a handshake between the computers that shows that they can receive and send packets to one another, along with MAC addresses, ARP tables, and keeping things efficient.
 
 
+-
+-
+-
+-
 
 
 
