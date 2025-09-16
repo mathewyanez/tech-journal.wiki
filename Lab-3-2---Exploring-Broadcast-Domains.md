@@ -2,6 +2,11 @@
 
 ARP is just a handshake between the computers that shows that they can receive and send packets to one another, along with MAC addresses, ARP tables, and keeping things efficient.
 
+
+
+
+
+
 Deliverable 1: The source mac address is Ethernet II, Src: EliteGroupCo_a6:49:0b (1c:69:7a:a6:49:0b), Dst: IETF-VRRP-VRID_ca (00:00:5e:00:01:ca).
 
 This is the same as last time it was the same MAC address, it is just our routers mac address, every time a packet hits a MAC address the address is changed. It is not Google servers MAC address. The devices needs to be local to receive the MAC address. Same Local Area Network. 
