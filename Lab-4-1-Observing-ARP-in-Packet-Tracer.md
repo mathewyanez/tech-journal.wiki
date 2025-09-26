@@ -1,3 +1,7 @@
+In this lab discovered how even if there is a connection to the router, until traffic actually goes through it the PC Will not show up in its MAC-Address table. 
+
+
+
 There is no IP address, the MAC address is 0060.2FD0.A46D
 
 The Switch has no IP addresses assigned. 
