@@ -13,44 +13,7 @@ Question 6:
 The attacker was looking for an email address to likely phish dwake.
 
 
-Question 7: 
-Insert Screenshot 
-Screenshot Description 
-Vocab: (if needed)
-
-Question 8: 
-Insert Screenshot 
-Screenshot Description 
-Vocab: (if needed)
-
-Question 9: 
-Insert Screenshot 
-Screenshot Description 
-Vocab: (if needed)
-
-Question 10: 
-Insert Screenshot 
-Screenshot Description 
-Vocab: (if needed)
-
-
-Question 11: 
-Insert Screenshot 
-Screenshot Description 
-Vocab: (if needed)
-
-
-Question 12: 
-Insert Screenshot 
-Screenshot Description 
-Vocab: (if needed)
-
-
-Question 13: 
-Insert Screenshot 
-Screenshot Description 
-Vocab: (if needed)
-
+Completed lab through docs, overall learned learned a little more about scanning through logs for basic information.
 
 
 
