@@ -18,5 +18,5 @@
 
 10. If TechNova were breached by a real attacker, should the leadership team face legal consequences? why or why not? 
 
-Depends on what information is leaked, what NDA's or forms were signed, what they were resposible for.
-If they signed that the data were safe with them it would not be ok.
+**Depends on what information is leaked, what NDA's or forms were signed, what they were resposible for.**
+**If they signed that the data were safe with them it would not be ok.**
